@@ -1,0 +1,94 @@
+.book-card {
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(24, 93, 162, 0.75);
+  background: #f5cbe9;
+  margin: 50px auto;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cover {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  transition: filter 0.3s;
+}
+
+.book-card:hover .cover {
+  filter: brightness(0.96);
+}
+
+.info {
+  width: 90%;
+  padding: 18px 0 15px 0;
+  text-align: left;
+}
+
+h2 {
+  color: #254568;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.year {
+  font-size: 13px;
+  color: #8091a5;
+  margin: 3px 0 10px 0;
+}
+
+.availability {
+  background: #4ecd7d;
+  color: #fff;
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 12px;
+  margin: 7px 0 14px 0;
+  display: inline-block;
+}
+
+.genres {
+  margin-top: 8px;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.genre {
+  background: #e1ecfa;
+  color: #264f89;
+  border-radius: 6px;
+  padding: 3px 7px;
+  font-size: 12px;
+  margin: 0 3px;
+  display: inline-block;
+}
+
+.reviews {
+  margin-top: 15px;
+}
+
+.review-row {
+  justify-content: space-between;
+  background: #fcfcfc;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-bottom: 7px;
+  border: 1px solid #f0f0f5;
+}
+
+.comment {
+  font-size: 20px;
+  color: #000000;
+}
+
+.stars {
+  color: #f39d12;
+  font-size: 20px;
+}

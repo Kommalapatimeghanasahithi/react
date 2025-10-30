@@ -1,0 +1,36 @@
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 280px;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  padding: 15px;
+}
+
+.status {
+  background-color: teal;
+  color: white;
+  border-radius: 5px;
+  padding: 5px;
+  margin-left: 5px;
+}
+
+.hobby {
+  background-color: lightcoral;
+  border-radius: 5px;
+  padding: 5px;
+  margin: 3px;
+  display: inline-block;
+}
+
+.post {
+  margin-bottom: 5px;
+}

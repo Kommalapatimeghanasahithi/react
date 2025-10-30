@@ -1,0 +1,81 @@
+.card {
+  width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  font-family: Arial, sans-serif;
+  margin: 20px auto;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 15px;
+  text-align: center;
+}
+
+.name {
+  margin: 0;
+  color: #333;
+}
+
+.age {
+  color: #666;
+  font-size: 14px;
+}
+
+.status {
+  margin-top: 5px;
+}
+
+.status-badge {
+  background-color: green;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.hobbies {
+  margin-top: 10px;
+}
+
+.hobby {
+  display: inline-block;
+  background-color: lavender;
+  padding: 5px 8px;
+  margin: 3px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.posts {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.post {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.post-title {
+  font-weight: bold;
+}
+
+.likes {
+  color: crimson;
+}
